@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capacité 2 – Analyser la communication par les phénomènes relationnels</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --bg: #e8f0f2; --card-bg: #ffffff; --accent-1: #2b6777; --accent-2: #52ab98; --text: #1a2a3a; --text-light: #5a6a7a; --shadow: 0 8px 32px rgba(43,103,119,0.12); }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Source Sans 3', sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; }
+        .container { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+        header { padding: 40px 0 24px; }
+        .back { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: var(--accent-2); font-weight: 600; font-size: 0.9rem; margin-bottom: 20px; transition: gap 0.2s; }
+        .back:hover { gap: 12px; }
+        .badge { display: inline-block; background: var(--accent-1); color: #fff; font-size: 0.7rem; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; padding: 5px 14px; border-radius: 30px; margin-bottom: 12px; }
+        h1 { font-family: 'Playfair Display', serif; font-size: clamp(1.5rem, 4vw, 2.2rem); font-weight: 900; color: var(--accent-1); line-height: 1.2; margin-bottom: 8px; }
+        .desc { color: var(--text-light); font-size: 1.05rem; margin-bottom: 32px; }
+        .image-wrapper { background: var(--card-bg); border-radius: 16px; box-shadow: var(--shadow); overflow: hidden; margin-bottom: 40px; animation: fadeUp 0.5s ease forwards; }
+        .image-wrapper img { width: 100%; height: auto; display: block; }
+        nav.pagination { display: flex; justify-content: space-between; padding-bottom: 48px; gap: 16px; }
+        nav.pagination a { text-decoration: none; color: var(--accent-1); font-weight: 600; font-size: 0.9rem; padding: 10px 20px; background: var(--card-bg); border-radius: 10px; box-shadow: var(--shadow); transition: transform 0.2s, box-shadow 0.2s; }
+        nav.pagination a:hover { transform: translateY(-2px); box-shadow: 0 12px 36px rgba(43,103,119,0.18); }
+        footer { text-align: center; padding: 16px 0 32px; font-size: 0.8rem; color: var(--text-light); opacity: 0.6; }
+        @keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a class="back" href="index.html"><span>←</span> Retour à l'accueil</a>
+            <div class="badge">Capacité 2</div>
+            <h1>Analyser la communication par les phénomènes relationnels</h1>
+            <p class="desc">Observer, identifier et comprendre les phénomènes de pouvoir, influence, conflit et coopération dans la communication.</p>
+        </header>
+        <div class="image-wrapper">
+            <img src="images/2_capacite_analyser_communication_phenomenes.png" alt="Infographie analyser la communication par les phénomènes relationnels">
+        </div>
+        <nav class="pagination">
+            <a href="capacite1.html">← Capacité 1</a>
+            <a href="index.html">Accueil →</a>
+        </nav>
+        <footer>© 2025/2026 – Chergui Slimane – Cours de STMG – Site Éducatif</footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SDGN – Thème 1 : Chapitre 6 – Communication, influence, motivation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --bg: #e8f0f2; --card-bg: #ffffff; --accent-1: #2b6777; --accent-2: #52ab98; --text: #1a2a3a; --text-light: #5a6a7a; --shadow: 0 8px 32px rgba(43,103,119,0.12); --shadow-hover: 0 16px 48px rgba(43,103,119,0.22); }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Source Sans 3', sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; overflow-x: hidden; }
+        body::before { content: ''; position: fixed; top: -50%; right: -20%; width: 800px; height: 800px; background: radial-gradient(circle, rgba(82,171,152,0.08) 0%, transparent 70%); z-index: 0; pointer-events: none; }
+        body::after { content: ''; position: fixed; bottom: -30%; left: -10%; width: 600px; height: 600px; background: radial-gradient(circle, rgba(43,103,119,0.06) 0%, transparent 70%); z-index: 0; pointer-events: none; }
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; position: relative; z-index: 1; }
+        header { text-align: center; padding: 60px 0 20px; }
+        .badge { display: inline-block; background: var(--accent-1); color: #fff; font-size: 0.75rem; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; padding: 6px 18px; border-radius: 30px; margin-bottom: 20px; }
+        h1 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 900; color: var(--accent-1); line-height: 1.15; margin-bottom: 8px; }
+        h2 { font-family: 'Source Sans 3', sans-serif; font-size: clamp(1.1rem, 2.5vw, 1.5rem); font-weight: 400; color: var(--text-light); margin-bottom: 12px; }
+        .subtitle { font-size: 0.95rem; color: var(--text-light); opacity: 0.7; }
+        .divider { width: 60px; height: 3px; background: linear-gradient(90deg, var(--accent-1), var(--accent-2)); border-radius: 2px; margin: 24px auto 40px; }
+        .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px; padding-bottom: 60px; max-width: 700px; margin: 0 auto; }
+        .card { background: var(--card-bg); border-radius: 16px; overflow: hidden; box-shadow: var(--shadow); transition: transform 0.35s cubic-bezier(0.22,1,0.36,1), box-shadow 0.35s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; position: relative; opacity: 0; transform: translateY(30px); animation: fadeUp 0.6s ease forwards; }
+        .card:nth-child(1) { animation-delay: 0.1s; } .card:nth-child(2) { animation-delay: 0.2s; }
+        .card:hover { transform: translateY(-6px); box-shadow: var(--shadow-hover); }
+        .card-number { position: absolute; top: 16px; left: 16px; width: 36px; height: 36px; background: var(--accent-1); color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.95rem; z-index: 2; }
+        .card-icon { font-size: 3rem; padding: 40px 24px 16px; text-align: center; }
+        .card-body { padding: 0 24px 28px; flex: 1; display: flex; flex-direction: column; }
+        .card-title { font-family: 'Playfair Display', serif; font-size: 1.15rem; font-weight: 800; color: var(--accent-1); margin-bottom: 8px; line-height: 1.3; }
+        .card-desc { font-size: 0.9rem; color: var(--text-light); line-height: 1.55; flex: 1; }
+        .card-arrow { display: flex; align-items: center; gap: 6px; margin-top: 16px; font-size: 0.85rem; font-weight: 600; color: var(--accent-2); transition: gap 0.25s ease; }
+        .card:hover .card-arrow { gap: 12px; }
+        footer { text-align: center; padding: 24px 0 40px; font-size: 0.8rem; color: var(--text-light); opacity: 0.6; }
+        @keyframes fadeUp { to { opacity: 1; transform: translateY(0); } }
+        @media (max-width: 600px) { .cards { grid-template-columns: 1fr; } header { padding: 40px 0 16px; } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="badge">Programme de SDGN</div>
+            <h1>Thème 1 – De l'individu à l'acteur</h1>
+            <h2>Chapitre 6 : Communication, influence, motivation</h2>
+            <p class="subtitle">Les Fiches Capacité</p>
+            <div class="divider"></div>
+        </header>
+        <div class="cards">
+            <a class="card" href="capacite1.html">
+                <div class="card-number">1</div>
+                <div class="card-icon">📢🔄</div>
+                <div class="card-body">
+                    <div class="card-title">Analyser une situation de communication</div>
+                    <div class="card-desc">Identifier les composantes clés : émetteur, récepteur, message, canal, contexte, code, bruit et feedback.</div>
+                    <div class="card-arrow">Voir la fiche <span>→</span></div>
+                </div>
+            </a>
+            <a class="card" href="capacite2.html">
+                <div class="card-number">2</div>
+                <div class="card-icon">👑🤝</div>
+                <div class="card-body">
+                    <div class="card-title">Analyser la communication par les phénomènes relationnels</div>
+                    <div class="card-desc">Observer, identifier et comprendre les phénomènes de pouvoir, influence, conflit et coopération.</div>
+                    <div class="card-arrow">Voir la fiche <span>→</span></div>
+                </div>
+            </a>
+        </div>
+        <footer>© 2025/2026 – Chergui Slimane – Cours de STMG – Site Éducatif</footer>
+    </div>
+</body>
+</html>
